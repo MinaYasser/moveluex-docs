@@ -49,11 +49,9 @@
 | :---: | :---: |
 | ![Italy Destinations](screenshots/07-desktop-destinations-italy.png) | ![Europe Destinations](screenshots/08-desktop-destinations-europe.png) |
 
-### B2B Partnerships & Clear Policies
+### B2B Partnerships
 
-| Travel Trade & B2B Partnerships | Conditions (48h Free Cancellation & Bank Transfer) |
-| :---: | :---: |
-| ![B2B Partnerships](screenshots/09-desktop-partnerships.png) | ![Policies](screenshots/10-desktop-policies.png) |
+![B2B Partnerships](screenshots/09-desktop-partnerships.png)
 
 ### Structured Quote Form & Footer
 
@@ -100,11 +98,8 @@
    - Multi-mode enquiry form (`One-way`, `Round trip`, `Hourly / Event`, `B2B Partnership`).
    - Built for **Netlify Forms** with honeypot spam protection, direct `mailto:booking@moveluex.com` handoff, and pre-filled **WhatsApp** (`+39 351 524 0170`) confirmation links.
 
-6. **Transparent Conditions & Policies**
-   - **Free cancellation up to 48 hours** before scheduled service.
-   - **Payment by bank transfer** prior to travel.
-   - **Complimentary waiting time:** 60 min (airports & train stations) / 15 min (city & hotel pick-ups).
-   - Dedicated `terms.html` and `privacy.html` legal pages.
+6. **Transparent Conditions & Legal Pages**
+   - **Free cancellation up to 48 hours** before scheduled service and **payment by bank transfer** prior to travel — clearly surfaced in the FAQ, quote panel, footer, and dedicated `terms.html` & `privacy.html` legal pages (standalone Good to Know band removed per client preference for a cleaner flow).
 
 7. **Mobile-First Luxury Craft**
    - Verified zero horizontal overflow (`375px === 375px`), crisp enlarged header crest, balanced single-row mobile header, stacked feature cards, and compact floating action buttons.
